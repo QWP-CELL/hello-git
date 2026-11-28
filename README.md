@@ -1,7 +1,13 @@
-# Gitt
+# hello-git
 
-个人 Git 练习 / 代码仓库。
+Git / GitHub 练习仓库。
 
-## 目录
+## 用途
 
-（待补充）
+- 练习 Git 基本操作（提交、分支、推送）
+- 存放日常练习代码
+
+## 本地环境
+
+- Windows + Git for Windows
+- 默认分支：`main`
