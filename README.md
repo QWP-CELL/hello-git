@@ -11,3 +11,4 @@ Git / GitHub 练习仓库。
 
 - Windows + Git for Windows
 - 默认分支：`main`
+- 并行开发用 git worktree（feat-b）
